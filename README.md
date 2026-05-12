@@ -1,4 +1,4 @@
-# RebuilderAI 면접용 3D 학습 데모
+# 3D 학습 데모
 
 > Three.js / WebGPU / Shader 핵심 개념을 한 페이지에서 시각적으로 보여주는 인터랙티브 학습 노트.
 > 면접 자리에서 "3D 도메인은 처음이지만 핵심을 빠르게 잡았다"는 점을 보여주기 위한 데모입니다.
@@ -72,13 +72,9 @@ GitHub repo와 연동하는 게 가장 간단합니다.
 ### 1) GitHub repo로 push
 
 ```bash
-cd rebuilderai-demo
 git init
 git add .
-git commit -m "feat: RebuilderAI 면접용 3D 학습 데모"
-gh repo create rebuilderai-demo --public --source=. --push
-# 또는 GitHub 웹에서 repo 생성 후
-git remote add origin git@github.com:<USERNAME>/rebuilderai-demo.git
+git commit -m "feat: 3D 학습 데모"
 git branch -M main
 git push -u origin main
 ```
@@ -87,7 +83,7 @@ git push -u origin main
 
 1. https://vercel.com/new 접속
 2. 위 repo 선택 → Framework: **Next.js** (자동 감지)
-3. Root Directory를 `rebuilderai-demo` 로 지정 (모노레포가 아니면 기본값 OK)
+3. Root Directory를 `3d-demo` 로 지정 (모노레포가 아니면 기본값 OK)
 4. Build / Output 설정은 기본값 그대로 (`next build` / `.next`)
 5. **Deploy** 클릭 — 1-2분 후 `<project>.vercel.app` URL 발급
 
@@ -107,7 +103,7 @@ git push -u origin main
 ## 프로젝트 구조
 
 ```
-rebuilderai-demo/
+3d-demo/
 ├── README.md
 ├── next.config.mjs           # Three.js transpile + .glsl asset loader
 ├── tailwind.config.ts        # 다크 팔레트, accent 컬러
